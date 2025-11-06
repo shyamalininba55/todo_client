@@ -1,0 +1,41 @@
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f3ec78, #af4261);
+}
+
+.counter {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.counter:hover {
+  transform: scale(1.05);
+}
+
+.counter h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.counter button {
+  padding: 10px 25px;
+  font-size: 1.2rem;
+  border: none;
+  background: #af4261;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.counter button:hover {
+  background: #922a50;
+}
